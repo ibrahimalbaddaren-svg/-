@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loving Homes | Luxury Dog Hotel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+   <nav class="nav-inner" aria-label="التنقل الرئيسي">
+  <a href="index.html" class="logo">
+    <div class="logo-icon" aria-hidden="true">🐾</div>
+    <div class="logo-text">
+      <span class="logo-name">لوفينغ هومز</span>
+    </div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="our-story.html">قصتنا</a></li>
+    <li><a href="services.html">الخدمات</a></li>
+    <li><a href="packages.html">الحزم</a></li>
+    <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+
+  <div class="zoom-controls">
+    <button id="textZoomBtn" class="zoom-btn" title="تغيير حجم الخط">A+</button>
+  </div>
+
+  <button class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding: 100px 0; text-align: center; background: var(--bg-cream);">
+    <div class="container">
+      <h1>Welcome to Loving Homes</h1>
+      <p>The ultimate luxury stay for your furry friends in Hong Kong.</p>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+<audio id="navSound" preload="auto">
+  <source src="c:\Users\المهندس ابراهيم\OneDrive\Desktop\click-sound.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // ننتظر حتى يتم تحميل الصفحة
+  document.addEventListener('DOMContentLoaded', function() {
+    const navSound = document.getElementById('navSound');
+    // نحدد جميع الروابط الموجودة في القائمة العلوية
+    const navLinks = document.querySelectorAll('.nav-menu a');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        // تشغيل الصوت فور الضغط
+        navSound.play();
+        
+        // تأخير بسيط جداً (200 ملي ثانية) لكي يسمع المستخدم الصوت قبل الانتقال للصفحة التالية
+        const destination = this.getAttribute('href');
+        if (destination && destination !== '#') {
+          e.preventDefault(); 
+          setTimeout(() => {
+            window.location.href = destination;
+          }, 200); 
+        }
+      });
+    });
+  });
+</script>
+
+<script src="script.js"></script>
+</body>
+</body>
+</html>

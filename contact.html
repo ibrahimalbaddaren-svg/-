@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تواصل مع لوفينغ هومز – احجز إقامة لكلبك أو استفسر عن خدماتنا في هونج كونج." />
+  <title>تواصل معنا | لوفينغ هومز – هونج كونج</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+   <nav class="nav-inner" aria-label="التنقل الرئيسي">
+  <a href="index.html" class="logo">
+    <div class="logo-icon" aria-hidden="true">🐾</div>
+    <div class="logo-text">
+      <span class="logo-name">لوفينغ هومز</span>
+    </div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="our-story.html">قصتنا</a></li>
+    <li><a href="services.html">الخدمات</a></li>
+    <li><a href="packages.html">الحزم</a></li>
+    <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+
+  <div class="zoom-controls">
+    <button id="textZoomBtn" class="zoom-btn" title="تغيير حجم الخط">A+</button>
+  </div>
+
+  <button class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <section class="page-hero">
+    <div class="container">
+      <nav aria-label="مسار التنقل" class="breadcrumb">
+        <a href="index.html">الرئيسية</a>
+        <span class="sep" aria-hidden="true">›</span>
+        <span class="current" aria-current="page">تواصل معنا</span>
+      </nav>
+      <h1>تواصل معنا</h1>
+      <p>يسعدنا سماعك. تواصل معنا للحجز أو الاستفسار.</p>
+    </div>
+  </section>
+
+  <section class="contact-section" style="padding:5rem 0;">
+    <div class="container">
+
+      <div class="contact-grid">
+
+        <div class="contact-info-col">
+          <h2>كيف يمكننا مساعدتك؟</h2>
+          <p>سواء أردت حجز إقامة أو الاستفسار عن حزمنا أو الحصول على نصيحة – فريقنا الودود هنا من أجلك.</p>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📞</div>
+            <div>
+              <h4>الهاتف</h4>
+              <p>٠٠٠٠ ٠٠٠٠ ٨٥٢+ <small>الاثنين–الجمعة: ٨ص–٨م | السبت–الأحد: ٩ص–٦م</small></p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h4>البريد الإلكتروني</h4>
+              <p>info@lovinghomes.hk <small>نرد عادةً خلال ٢٤ ساعة</small></p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📍</div>
+            <div>
+              <h4>الموقع</h4>
+              <p>هونج كونج <small>التوصيل والاستلام في جميع أنحاء هونج كونج</small></p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">🏥</div>
+            <div>
+              <h4>الطوارئ البيطرية</h4>
+              <p>٠٠٠١ ٠٠٠٠ ٨٥٢+ <small>متاح ٢٤ ساعة، ٧ أيام في الأسبوع</small></p>
+            </div>
+          </div>
+
+          <div style="margin-top:1.5rem; border-radius:var(--radius-md); overflow:hidden; box-shadow:var(--shadow-md);">
+            <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=500&q=80&fit=crop" alt="كلب سعيد في لوفينغ هومز" style="width:100%; height:200px; object-fit:cover;" loading="lazy" />
+          </div>
+        </div>
+
+        <div>
+          <div class="contact-form-wrapper">
+            <h2>أرسل لنا رسالة</h2>
+            <p>املأ النموذج وسيتواصل معك فريقنا في أقرب وقت ممكن.</p>
+
+            <form id="contactForm" novalidate aria-label="نموذج الاستفسار">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">الاسم الكامل <span aria-hidden="true">*</span></label>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="مثال: أحمد محمد" autocomplete="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">البريد الإلكتروني <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="example@email.com" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">رقم الهاتف <small style="font-weight:400;color:var(--text-light);">(اختياري)</small></label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="٠٠٠٠ ٠٠٠٠ ٨٥٢+" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="dog-name">اسم الكلب</label>
+                  <input type="text" id="dog-name" name="dog_name" class="form-control" placeholder="مثال: ماكس، بيلا" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="package">الحزمة المطلوبة</label>
+                <select id="package" name="package" class="form-control">
+                  <option value="" disabled selected>اختر حزمة (اختياري)</option>
+                  <option value="day">حزمة اليوم</option>
+                  <option value="classic">الحزمة الكلاسيكية</option>
+                  <option value="premier">الحزمة المميزة</option>
+                  <option value="custom">حزمة مخصصة</option>
+                  <option value="general">استفسار عام</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">الرسالة <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" class="form-control" placeholder="أخبرنا عن كلبك وما الذي تبحث عنه..." required></textarea>
+              </div>
+
+              <div class="form-group">
+                <label style="display:flex;align-items:flex-start;gap:0.6rem;font-weight:400;cursor:pointer;flex-direction:row-reverse;">
+                  <span style="font-size:0.85rem;color:var(--text-mid);text-align:right;">
+                    أوافق على قيام لوفينغ هومز بتخزين معلوماتي للرد على هذا الاستفسار.
+                    <a href="#" style="font-size:0.85rem;">سياسة الخصوصية</a>
+                  </span>
+                  <input type="checkbox" id="consent" name="consent" style="margin-top:3px;width:auto;flex-shrink:0;" />
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">إرسال الرسالة ✉️</button>
+
+              <div id="formSuccess" class="form-success" aria-live="polite">
+                ✅ شكراً لك! تم إرسال رسالتك. سنتواصل معك خلال ٢٤ ساعة.
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:0 0 5rem; background:var(--bg-white);" aria-labelledby="faq-h">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">الأسئلة الشائعة</span>
+        <h2 id="faq-h">أسئلة متكررة</h2>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div style="max-width:740px; margin:0 auto;" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="accordion-btn" aria-expanded="false">
+            كيف أحجز إقامة لكلبي؟
+            <span class="accordion-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="accordion-panel">
+            <p>ببساطة املأ نموذج الاتصال أعلاه أو اتصل بنا. سيناقش أحد أفراد فريقنا متطلباتك ويوصي بأفضل حزمة ويؤكد التوفر.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="accordion-btn" aria-expanded="false">
+            ماذا يجب أن أحضر لإقامة كلبي؟
+            <span class="accordion-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="accordion-panel">
+            <p>يُرجى إحضار سجلات التطعيم وأي أدوية منتظمة وطعامه المعتاد (في حال اتباعه نظاماً خاصاً) وأي ألعاب أو عناصر مريحة مفضلة.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="accordion-btn" aria-expanded="false">
+            هل تقدمون خدمة التوصيل والاستلام؟
+            <span class="accordion-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="accordion-panel">
+            <p>نعم! نقدم توصيلاً واستلاماً من الباب إلى الباب في جميع أنحاء هونج كونج. يمكن ترتيب ذلك عند الحجز وهو متاح لجميع الحزم.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="accordion-btn" aria-expanded="false">
+            هل يمكنكم رعاية الكلاب ذات الحالات الصحية؟
+            <span class="accordion-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="accordion-panel">
+            <p>بالتأكيد. خدماتنا البيطرية ٢٤/٧ تجعلنا مجهزين لرعاية الكلاب ذات الاحتياجات الطبية الخاصة. يُرجى إبلاغنا عند الحجز.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="accordion-btn" aria-expanded="false">
+            هل يمكنني تلقي تحديثات عن كلبي أثناء إقامته؟
+            <span class="accordion-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="accordion-panel">
+            <p>بالطبع! في الحزمة المميزة تتلقى صوراً وتحديثات يومية. كما يمكنك دائماً الاتصال بنا للاطمئنان على كلبك في أي وقت.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand footer-col">
+        <a href="index.html" class="footer-logo">
+          <div class="logo-icon" aria-hidden="true">🐾</div>
+          <div class="logo-text">
+            <span class="logo-name">لوفينغ هومز</span>
+            <span class="logo-tagline">فندق الكلاب الفاخر</span>
+          </div>
+        </a>
+        <p class="footer-desc">فندق الكلاب الأول في هونج كونج مع رعاية فاخرة وخدمات بيطرية ٢٤/٧.</p>
+        <div class="footer-contacts">
+          <span>📍 هونج كونج</span>
+          <span>📞 ٠٠٠٠ ٠٠٠٠ ٨٥٢+</span>
+          <span>✉️ info@lovinghomes.hk</span>
+        </div>
+      </div>
+      <div class="footer-col"><h4>التنقل</h4><ul class="footer-links"><li><a href="index.html">الرئيسية</a></li><li><a href="services.html">الخدمات</a></li><li><a href="packages.html">الحزم</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+      <div class="footer-col"><h4>الخدمات</h4><ul class="footer-links"><li><a href="services.html">صالون التزيين</a></li><li><a href="services.html">إيواء الكلاب</a></li><li><a href="services.html">الرعاية البيطرية</a></li><li><a href="services.html">خدمة التوصيل</a></li></ul></div>
+      <div class="footer-col"><h4>ساعات العمل</h4><ul class="footer-links"><li><a href="#">الاثنين – الجمعة: ٨ص – ٨م</a></li><li><a href="#">السبت – الأحد: ٩ص – ٦م</a></li><li><a href="#">الخدمات البيطرية: ٢٤/٧</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© ٢٠٢٥ فندق لوفينغ هومز، هونج كونج. جميع الحقوق محفوظة.</p>
+      <p>الإصدار الثاني – Pearson BTEC IT الوحدة ٦</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<audio id="navSound" preload="auto">
+  <source src="c:\Users\المهندس ابراهيم\OneDrive\Desktop\click-sound.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // ننتظر حتى يتم تحميل الصفحة
+  document.addEventListener('DOMContentLoaded', function() {
+    const navSound = document.getElementById('navSound');
+    // نحدد جميع الروابط الموجودة في القائمة العلوية
+    const navLinks = document.querySelectorAll('.nav-menu a');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        // تشغيل الصوت فور الضغط
+        navSound.play();
+        
+        // تأخير بسيط جداً (200 ملي ثانية) لكي يسمع المستخدم الصوت قبل الانتقال للصفحة التالية
+        const destination = this.getAttribute('href');
+        if (destination && destination !== '#') {
+          e.preventDefault(); 
+          setTimeout(() => {
+            window.location.href = destination;
+          }, 200); 
+        }
+      });
+    });
+  });
+</script>
+
+<script src="script.js"></script>
+</body>
+</body>
+</html>

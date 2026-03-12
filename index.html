@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="لوفينغ هومز – فندق الكلاب الأول في هونج كونج. إقامة فاخرة، تزيين احترافي، ورعاية بيطرية ٢٤/٧." />
+  <title>لوفينغ هومز | فندق الكلاب الفاخر – هونج كونج</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
+
+<header class="site-header" role="banner">
+  <div class="container">
+   <nav class="nav-inner" aria-label="التنقل الرئيسي">
+  <a href="index.html" class="logo">
+    <div class="logo-icon" aria-hidden="true">🐾</div>
+    <div class="logo-text">
+      <span class="logo-name">لوفينغ هومز</span>
+    </div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="our-story.html">قصتنا</a></li>
+    <li><a href="services.html">الخدمات</a></li>
+    <li><a href="packages.html">الحزم</a></li>
+    <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+  </ul>
+
+  <div class="zoom-controls">
+    <button id="textZoomBtn" class="zoom-btn" title="تغيير حجم الخط">A+</button>
+  </div>
+
+  <button class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+  </div>
+  <div class="zoom-controls" style="display: flex; align-items: center; gap: 10px;">
+    
+    <button id="musicToggleBtn" class="zoom-btn" style="cursor: pointer; background: #FF6B35; border: none; padding: 5px 10px; border-radius: 5px; color: white;">🎵 تشغيل</button>
+    
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="textZoomBtn" class="zoom-btn">A+</button>
+
+    <script>
+        // برمجة الزر مباشرة داخل HTML لضمان العمل
+        const mBtn = document.getElementById('musicToggleBtn');
+        const mAudio = document.getElementById('bgMusic');
+
+        mBtn.onclick = function() {
+            if (mAudio.paused) {
+                mAudio.play();
+                mBtn.innerHTML = "⏸️ إيقاف";
+                mBtn.style.background = "#00B4D8"; // تغيير اللون عند التشغيل
+            } else {
+                mAudio.pause();
+                mBtn.innerHTML = "🎵 تشغيل";
+                mBtn.style.background = "#FF6B35"; // العودة للون البرتقالي
+            }
+        };
+    </script>
+</div>
+</header>
+
+<main id="main-content">
+
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-text">
+        <div class="hero-badge">🏆 الفندق الأول للكلاب في هونج كونج</div>
+        <h1 id="hero-heading">
+          بيتٌ <em>بعيداً</em> <span class="highlight">عن البيت</span>
+        </h1>
+        <p class="hero-desc">
+          يقدم لوفينغ هومز إقامة فاخرة وخدمات تزيين احترافية ورعاية بيطرية على مدار الساعة.
+          لأن حيوانك الأليف يستحق الأفضل دائماً.
+        </p>
+        <div class="hero-actions">
+          <a href="packages.html" class="btn btn-primary">🐾 عرض الحزم</a>
+          <a href="contact.html" class="btn btn-outline">احجز إقامة</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-stack">
+          <img
+            src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=700&q=85&fit=crop"
+            alt="كلب سعيد في لوفينغ هومز"
+            class="hero-main-img"
+          />
+          <div class="hero-img-badge">
+            <span class="big">٢٤/٧</span>
+            <span class="label">رعاية بيطرية</span>
+          </div>
+          <div class="hero-img-badge2">
+            <span class="badge2-icon">⭐</span>
+            <div class="badge2-text">
+              <span class="b2-title">تقييم ممتاز</span>
+              <span class="b2-sub">من أصحاب الكلاب</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="stats-section" aria-label="إحصائياتنا">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-icon" aria-hidden="true">🐕</span>
+        <span class="stat-number" data-target="500" data-suffix="+">٥٠٠+</span>
+        <span class="stat-label">كلب سعيد</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon" aria-hidden="true">⭐</span>
+        <span class="stat-number" data-target="98" data-suffix="%">٩٨%</span>
+        <span class="stat-label">رضا العملاء</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon" aria-hidden="true">🏥</span>
+        <span class="stat-number" data-target="24" data-suffix="/٧">٢٤/٧</span>
+        <span class="stat-label">رعاية بيطرية</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon" aria-hidden="true">✂️</span>
+        <span class="stat-number" data-target="3" data-suffix=" حزم">٣ حزم</span>
+        <span class="stat-label">تناسب جميع الاحتياجات</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facilities-section" aria-labelledby="fac-heading">
+  <div class="container">
+
+    <div class="facilities-intro-grid">
+      <div class="facilities-img-stack">
+        <img
+          src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=700&q=85&fit=crop"
+          alt="كلبان يتمشيان في المراعي الخارجية"
+          class="fac-img-main"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1537151625747-768eb6cf92b2?w=300&q=85&fit=crop"
+          alt="كلب يلعب في الحديقة"
+          class="fac-img-thumb"
+        />
+      </div>
+
+      <div class="facilities-text">
+        <span class="section-label">مرافقنا</span>
+        <h2 id="fac-heading">بيئة مصممة بحب وعناية</h2>
+        <p>صمّمنا كل زاوية في لوفينغ هومز لتكون ملاذاً آمناً ومريحاً وممتعاً لكلبك الحبيب. من الغرف المكيّفة إلى المراعي الخضراء الواسعة.</p>
+        <ul class="facilities-list" aria-label="قائمة المرافق">
+          <li><span class="ficon" aria-hidden="true">❄️</span> غرف بتدفئة وتبريد تحت الأرضية وتلفزيون</li>
+          <li><span class="ficon" aria-hidden="true">🌿</span> مراعي خارجية آمنة بالكامل</li>
+          <li><span class="ficon" aria-hidden="true">🏥</span> عيادة بيطرية داخلية متكاملة</li>
+          <li><span class="ficon" aria-hidden="true">✂️</span> صالون تزيين ومنتجع احترافي</li>
+          <li><span class="ficon" aria-hidden="true">🏋️</span> حظيرة لعب داخلية ومسار رشاقة</li>
+          <li><span class="ficon" aria-hidden="true">🚗</span> خدمة التوصيل والاستلام من الباب</li>
+        </ul>
+        <a href="services.html" class="btn btn-teal">اكتشف جميع الخدمات</a>
+      </div>
+    </div>
+
+    <div class="facilities-photo-grid" role="list" aria-label="صور المرافق">
+      <div class="fac-photo" role="listitem">
+        <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=600&q=85&fit=crop" alt="غرفة إقامة فاخرة للكلاب" loading="lazy" />
+        <div class="fac-photo-label">غرف الإقامة الفاخرة</div>
+      </div>
+      <div class="fac-photo" role="listitem">
+        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&q=85&fit=crop" alt="خدمة تزيين الكلاب" loading="lazy" />
+        <div class="fac-photo-label">صالون التزيين</div>
+      </div>
+      <div class="fac-photo" role="listitem">
+        <img src="https://images.unsplash.com/photo-1517423568366-8b83523034fd?w=400&q=85&fit=crop" alt="كلاب تلعب في الهواء الطلق" loading="lazy" />
+        <div class="fac-photo-label">منطقة اللعب الخارجية</div>
+      </div>
+      <div class="fac-photo" role="listitem">
+        <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=400&q=85&fit=crop" alt="كلب سعيد في الحديقة" loading="lazy" />
+        <div class="fac-photo-label">المراعي الخضراء</div>
+      </div>
+      <div class="fac-photo" role="listitem">
+        <img src="https://images.unsplash.com/photo-1502673530728-f79b4cab31b1?w=400&q=85&fit=crop" alt="رعاية بيطرية للكلاب" loading="lazy" />
+        <div class="fac-photo-label">الرعاية البيطرية</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="why-section" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">لماذا لوفينغ هومز</span>
+      <h2 id="why-heading">راحة كلبك هي أولويتنا</h2>
+      <div class="divider" aria-hidden="true"></div>
+      <p>نجمع بين المرافق الفاخرة والرعاية الحقيقية لنمنح حيوانك الأليف تجربة لا تُنسى.</p>
+    </div>
+    <div class="why-grid" role="list">
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">🏥</div>
+        <h3>رعاية بيطرية ٢٤/٧</h3>
+        <p>فريق بيطري متخصص متاح على مدار الساعة لضمان سلامة وصحة كلبك في أي وقت.</p>
+      </article>
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">🌿</div>
+        <h3>مراعي خارجية آمنة</h3>
+        <p>مساحات خضراء واسعة ومسيّجة بالكامل حيث يستمتع كلبك باللعب والاستكشاف بحرية.</p>
+      </article>
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">❄️</div>
+        <h3>غرف مكيّفة بالكامل</h3>
+        <p>غرف مريحة بتدفئة وتبريد تحت الأرضية وتلفزيون للترفيه والراحة القصوى.</p>
+      </article>
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">📱</div>
+        <h3>تحديثات يومية بالصور</h3>
+        <p>لن تفتقد كلبك أبداً – نرسل لك صوراً وتحديثات يومية لتطمئن على سعادته.</p>
+      </article>
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">🚗</div>
+        <h3>خدمة التوصيل والاستلام</h3>
+        <p>توصيل واستلام مريح من الباب إلى الباب في جميع أنحاء هونج كونج.</p>
+      </article>
+      <article class="why-card" role="listitem">
+        <div class="why-icon-wrap" aria-hidden="true">✂️</div>
+        <h3>صالون تزيين احترافي</h3>
+        <p>مزيّنون محترفون يعتنون بكل التفاصيل لإبقاء كلبك أنيقاً ومنعشاً دائماً.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="dogs-section" aria-labelledby="dogs-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">ضيوفنا الأعزاء</span>
+      <h2 id="dogs-heading">أصدقاؤنا الذين نعتني بهم</h2>
+      <div class="divider" aria-hidden="true"></div>
+      <p>كل كلب يتلقى اهتماماً فردياً ومحبة خاصة طوال إقامته معنا.</p>
+    </div>
+    <div class="dogs-gallery" role="list" aria-label="معرض صور الكلاب">
+      <article class="dog-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=400&q=85&fit=crop&crop=face" alt="كلب ذهبي لطيف" loading="lazy" />
+        <div class="dog-overlay">
+          <h4>ماكس</h4>
+          <p>كلب ريتريفر ذهبي، ٣ سنوات</p>
+        </div>
+      </article>
+      <article class="dog-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=350&q=85&fit=crop&crop=face" alt="كلب صغير أبيض" loading="lazy" />
+        <div class="dog-overlay">
+          <h4>بيلا</h4>
+          <p>كلب بيشون فريزي، سنة ونصف</p>
+        </div>
+      </article>
+      <article class="dog-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?w=350&q=85&fit=crop&crop=face" alt="كلب بني ودود" loading="lazy" />
+        <div class="dog-overlay">
+          <h4>كوكي</h4>
+          <p>كلب بودل، سنتان</p>
+        </div>
+      </article>
+      <article class="dog-card" role="listitem">
+        <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=400&q=85&fit=crop&crop=face" alt="كلب هاسكي جميل" loading="lazy" />
+        <div class="dog-overlay">
+          <h4>لونا</h4>
+          <p>كلب هاسكي سيبيري، ٤ سنوات</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="services-section" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">خدماتنا</span>
+      <h2 id="services-heading">كل ما يحتاجه كلبك</h2>
+      <div class="divider" aria-hidden="true"></div>
+      <p>من التزيين إلى التنزه في الغابات، مجموعة كاملة من الخدمات المصممة لتلبية احتياجات كلبك.</p>
+    </div>
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-img">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=500&q=80&fit=crop" alt="تزيين الكلاب" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <div class="service-img-icon" aria-hidden="true">✂️</div>
+        </div>
+        <div class="service-body">
+          <h3>التزيين والعناية</h3>
+          <ul>
+            <li>صالون تزيين احترافي</li>
+            <li>استحمام كامل وتجفيف</li>
+            <li>قص الأظافر وتنظيف الأذنين</li>
+            <li>فرد وتصفيف الشعر</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-img">
+          <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=500&q=80&fit=crop" alt="كلاب تركض في الخارج" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <div class="service-img-icon" aria-hidden="true">🏃</div>
+        </div>
+        <div class="service-body">
+          <h3>الأنشطة والتمارين</h3>
+          <ul>
+            <li>تنزه يومي (حتى ٤ مرات)</li>
+            <li>مسارات الغابات</li>
+            <li>حظيرة لعب داخلية</li>
+            <li>مسار رشاقة وحفر الرمل</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-img">
+          <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=500&q=80&fit=crop" alt="غرفة كلب مريحة" loading="lazy" />
+          <div class="service-img-overlay"></div>
+          <div class="service-img-icon" aria-hidden="true">🏠</div>
+        </div>
+        <div class="service-body">
+          <h3>الإقامة الفاخرة</h3>
+          <ul>
+            <li>تدفئة وتبريد تحت الأرضية</li>
+            <li>تلفزيون في الغرفة</li>
+            <li>منطقة استرخاء</li>
+            <li>مراقبة ٢٤/٧</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="services.html" class="btn btn-teal">استكشف جميع الخدمات ←</a>
+    </div>
+  </div>
+</section>
+
+<section class="packages-section" aria-labelledby="packages-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">حزمنا</span>
+      <h2 id="packages-heading">اختر الإقامة المثالية</h2>
+      <div class="divider" aria-hidden="true"></div>
+      <p>ثلاث حزم مصممة بعناية تناسب كل احتياجاتك.</p>
+    </div>
+    <div class="packages-grid">
+
+      <article class="package-card">
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=400&q=80&fit=crop" alt="حزمة اليوم" loading="lazy" />
+        </div>
+        <div class="package-header">
+          <span class="pkg-icon" aria-hidden="true">🌤️</span>
+          <h3>حزمة اليوم</h3>
+          <p>مثالية لقضاء يوم ممتع</p>
+        </div>
+        <div class="package-body">
+          <ul class="package-features">
+            <li><span class="check" aria-hidden="true">✓</span> نزهتان يومياً</li>
+            <li><span class="check" aria-hidden="true">✓</span> منطقة لعب خارجية</li>
+            <li><span class="check" aria-hidden="true">✓</span> مسار الرشاقة</li>
+            <li><span class="check" aria-hidden="true">✓</span> حفر الرمل</li>
+          </ul>
+          <a href="contact.html" class="btn btn-dark package-cta">استفسر الآن</a>
+        </div>
+      </article>
+
+      <article class="package-card featured">
+        <span class="package-badge">الأكثر طلباً</span>
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&q=80&fit=crop" alt="الحزمة الكلاسيكية" loading="lazy" />
+        </div>
+        <div class="package-header">
+          <span class="pkg-icon" aria-hidden="true">⭐</span>
+          <h3>الحزمة الكلاسيكية</h3>
+          <p>مثالية للإقامات الليلية</p>
+        </div>
+        <div class="package-body">
+          <ul class="package-features">
+            <li><span class="check" aria-hidden="true">✓</span> ٣ نزهات / ٣ أنشطة يومياً</li>
+            <li><span class="check" aria-hidden="true">✓</span> حظيرة لعب داخلية</li>
+            <li><span class="check" aria-hidden="true">✓</span> منطقة استرخاء</li>
+            <li><span class="check" aria-hidden="true">✓</span> جلسة حلاقة وتنظيف</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary package-cta">استفسر الآن</a>
+        </div>
+      </article>
+
+      <article class="package-card">
+        <div class="package-img">
+          <img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b?w=400&q=80&fit=crop" alt="الحزمة المميزة" loading="lazy" />
+        </div>
+        <div class="package-header">
+          <span class="pkg-icon" aria-hidden="true">👑</span>
+          <h3>الحزمة المميزة</h3>
+          <p>تجربة الفخامة المطلقة</p>
+        </div>
+        <div class="package-body">
+          <ul class="package-features">
+            <li><span class="check" aria-hidden="true">✓</span> ٤ نزهات / ٤ أنشطة يومياً</li>
+            <li><span class="check" aria-hidden="true">✓</span> مساحة عشب خاصة</li>
+            <li><span class="check" aria-hidden="true">✓</span> تحديثات وصور يومية</li>
+            <li><span class="check" aria-hidden="true">✓</span> مكافآت شخصية</li>
+          </ul>
+          <a href="contact.html" class="btn btn-teal package-cta">استفسر الآن</a>
+        </div>
+      </article>
+
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="packages.html" class="btn btn-dark">قارن جميع الحزم ←</a>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials-section" aria-labelledby="testi-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">أصحاب سعداء</span>
+      <h2 id="testi-heading">ماذا يقول عملاؤنا</h2>
+      <div class="divider" aria-hidden="true"></div>
+    </div>
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="testi-stars" aria-label="تقييم ٥ نجوم">★★★★★</div>
+        <p class="testi-text">كلبي ماكس يعود دائماً سعيداً ومرتباً. الطاقم يهتم فعلاً بكل كلب كأنه ملكهم. أنصح بلوفينغ هومز لكل صاحب كلب في هونج كونج.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">🐾</div>
+          <div>
+            <span class="testi-name">سارة ل.</span>
+            <span class="testi-sub">صاحبة ماكس · جزيرة هونج كونج</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testi-stars" aria-label="تقييم ٥ نجوم">★★★★★</div>
+        <p class="testi-text">التحديثات اليومية بالصور أراحت بالي تماماً. كنت أسافر بثقة وأنا أعلم أن بيلا في أفضل الأيدي. الخدمة استثنائية.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">🐾</div>
+          <div>
+            <span class="testi-name">جيمس و.</span>
+            <span class="testi-sub">صاحب بيلا · كولون</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testi-stars" aria-label="تقييم ٥ نجوم">★★★★★</div>
+        <p class="testi-text">جربنا أماكن أخرى لكن لا شيء يضاهي لوفينغ هومز. الحزمة المميزة تستحق كل قرش لكلبتنا الصغيرة كوكي.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" aria-hidden="true">🐾</div>
+          <div>
+            <span class="testi-name">ليندا وتوم ج.</span>
+            <span class="testi-sub">أصحاب كوكي · المناطق الجديدة</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-box">
+      <h2 id="cta-heading">هل أنت مستعد لحجز إقامة كلبك؟</h2>
+      <p>تواصل مع فريقنا اليوم لترتيب تجربة مميزة لحيوانك الأليف.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-primary">🐾 تواصل معنا</a>
+        <a href="packages.html" class="btn btn-teal">عرض الحزم</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand footer-col">
+        <a href="index.html" class="footer-logo">
+          <div class="logo-icon" aria-hidden="true">🐾</div>
+          <div class="logo-text">
+            <span class="logo-name">لوفينغ هومز</span>
+            <span class="logo-tagline">فندق الكلاب الفاخر</span>
+          </div>
+        </a>
+        <p class="footer-desc">فندق الكلاب الأول في هونج كونج، يقدم رعاية فاخرة وخدمات تزيين احترافية ورعاية بيطرية على مدار الساعة.</p>
+        <div class="footer-contacts">
+          <span>📍 هونج كونج</span>
+          <span>📞 ٠٠٠٠ ٠٠٠٠ ٨٥٢+</span>
+          <span>✉️ info@lovinghomes.hk</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>التنقل</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="packages.html">الحزم</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>الخدمات</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">صالون التزيين</a></li>
+          <li><a href="services.html">إيواء الكلاب</a></li>
+          <li><a href="services.html">الرعاية البيطرية</a></li>
+          <li><a href="services.html">خدمة التوصيل</a></li>
+          <li><a href="services.html">مراقبة الحيوانات</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ساعات العمل</h4>
+        <ul class="footer-links">
+          <li><a href="#">الاثنين – الجمعة: ٨ص – ٨م</a></li>
+          <li><a href="#">السبت – الأحد: ٩ص – ٦م</a></li>
+          <li><a href="#">الخدمات البيطرية: ٢٤/٧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© ٢٠٢٥ فندق لوفينغ هومز للكلاب، هونج كونج. جميع الحقوق محفوظة.</p>
+      <p>الإصدار الثاني – Pearson BTEC IT الوحدة ٦</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<audio id="navSound" preload="auto">
+  <source src="c:\Users\المهندس ابراهيم\OneDrive\Desktop\click-sound.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  // ننتظر حتى يتم تحميل الصفحة
+  document.addEventListener('DOMContentLoaded', function() {
+    const navSound = document.getElementById('navSound');
+    // نحدد جميع الروابط الموجودة في القائمة العلوية
+    const navLinks = document.querySelectorAll('.nav-menu a');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        // تشغيل الصوت فور الضغط
+        navSound.play();
+        
+        // تأخير بسيط جداً (200 ملي ثانية) لكي يسمع المستخدم الصوت قبل الانتقال للصفحة التالية
+        const destination = this.getAttribute('href');
+        if (destination && destination !== '#') {
+          e.preventDefault(); 
+          setTimeout(() => {
+            window.location.href = destination;
+          }, 200); 
+        }
+      });
+    });
+  });
+</script>
+
+<script src="script.js"></script>
+</body>
+</body>
+</html>
